@@ -2575,7 +2575,7 @@
 <description>Srdce plné bielych ruží od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Vence zo živých kvetov.</description>
 <link>https://kvetyprevas.sk/produkty/srdce-plne-bielych-ruzi</link>
 <g:image_link>https://kvetyprevas.sk/storage/products/c_b9f4359275c4c48d823a0eb118929347.jpg</g:image_link>
-<g:price>259.99 EUR</g:price>
+<g:price>359.99 EUR</g:price>
 <g:availability>in_stock</g:availability>
 <g:brand>Kvety pre Vás</g:brand>
 <g:condition>new</g:condition>
@@ -3853,7 +3853,7 @@
 <item>
 <g:id>122403</g:id>
 <title>Kytica Luna</title>
-<description>Kytica Luna od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Z lásky, Vianoce, Od 25€ do 50€.</description>
+<description>Kytica Luna od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Z lásky, Od 25€ do 50€, Vianoce.</description>
 <link>https://kvetyprevas.sk/produkty/kytica-luna</link>
 <g:image_link>https://kvetyprevas.sk/storage/products/c_1e9fc60e4269a93778d90e6e12c7727e.jpg</g:image_link>
 <g:price>59.00 EUR</g:price>
@@ -3861,7 +3861,7 @@
 <g:brand>Kvety pre Vás</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
-<g:product_type>Z lásky &gt; Vianoce &gt; Od 25€ do 50€</g:product_type>
+<g:product_type>Z lásky &gt; Od 25€ do 50€ &gt; Vianoce</g:product_type>
 <g:custom_label_0>kytice</g:custom_label_0>
 <g:custom_label_1>35-60</g:custom_label_1>
 <g:custom_label_2>standard</g:custom_label_2>
@@ -4363,7 +4363,7 @@
 <item>
 <g:id>654541</g:id>
 <title>Kytica Peppermint</title>
-<description>Kytica Peppermint od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Z lásky, Od 25€ do 50€, Vianoce.</description>
+<description>Kytica Peppermint od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Vianoce, Od 25€ do 50€, Z lásky.</description>
 <link>https://kvetyprevas.sk/produkty/kytica-peppermint</link>
 <g:image_link>https://kvetyprevas.sk/storage/products/c_f27a9afbddfdacbff23e007e0da8c0f6.jpg</g:image_link>
 <g:price>47.00 EUR</g:price>
@@ -4371,7 +4371,7 @@
 <g:brand>Kvety pre Vás</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
-<g:product_type>Z lásky &gt; Od 25€ do 50€ &gt; Vianoce</g:product_type>
+<g:product_type>Vianoce &gt; Od 25€ do 50€ &gt; Z lásky</g:product_type>
 <g:custom_label_0>kytice</g:custom_label_0>
 <g:custom_label_1>35-60</g:custom_label_1>
 <g:custom_label_2>standard</g:custom_label_2>
@@ -6152,22 +6152,6 @@
 <g:custom_label_2>standard</g:custom_label_2>
 </item>
 <item>
-<g:id>451554</g:id>
-<title>Srdce umelé 02</title>
-<description>Srdce umelé 02 od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: umelý základ, Vence z umelých kvetov.</description>
-<link>https://kvetyprevas.sk/produkty/srdce-umele-02</link>
-<g:image_link>https://kvetyprevas.sk/storage/products/c_e7d44948c934dd6db80ac09b40b13e0b.jpg</g:image_link>
-<g:price>79.00 EUR</g:price>
-<g:availability>in_stock</g:availability>
-<g:brand>Kvety pre Vás</g:brand>
-<g:condition>new</g:condition>
-<g:identifier_exists>no</g:identifier_exists>
-<g:product_type>umelý základ &gt; Vence z umelých kvetov</g:product_type>
-<g:custom_label_0>smutocne</g:custom_label_0>
-<g:custom_label_1>60-100</g:custom_label_1>
-<g:custom_label_2>standard</g:custom_label_2>
-</item>
-<item>
 <g:id>452124</g:id>
 <title>Veniec umelý - slza 03</title>
 <description>Veniec umelý - slza 03 od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: umelý základ, Vence z umelých kvetov.</description>
@@ -7044,6 +7028,23 @@
 <g:custom_label_2>standard</g:custom_label_2>
 </item>
 <item>
+<g:id>215465</g:id>
+<title>Stabilizovaný boxík Candy</title>
+<description>Stabilizovaný boxík Candy od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Stabilizované boxy, Dekorácie zo stabilizovaných a sušených kvetov.</description>
+<link>https://kvetyprevas.sk/produkty/stabilizovany-boxik-candy</link>
+<g:image_link>https://kvetyprevas.sk/storage/products/c_6fc0e11143cdd005cc2df7116c556f2e.jpg</g:image_link>
+<g:price>39.00 EUR</g:price>
+<g:availability>in_stock</g:availability>
+<g:brand>Kvety pre Vás</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Stabilizované boxy &gt; Dekorácie zo stabilizovaných a sušených kvetov</g:product_type>
+<g:custom_label_0>boxy</g:custom_label_0>
+<g:custom_label_1>35-60</g:custom_label_1>
+<g:custom_label_2>standard</g:custom_label_2>
+<g:custom_label_3>najoblubenejsie</g:custom_label_3>
+</item>
+<item>
 <g:id>354544</g:id>
 <title>Adventný aranžmán Velvet</title>
 <description>Adventný aranžmán Velvet od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Vianoce.</description>
@@ -7079,7 +7080,7 @@
 <item>
 <g:id>639874</g:id>
 <title>Stabilizovaný box Cherry MAXI</title>
-<description>Stabilizovaný box Cherry MAXI od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Stabilizované boxy, Vianoce, Dekorácie zo stabilizovaných a sušených kvetov.</description>
+<description>Stabilizovaný box Cherry MAXI od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Vianoce, Stabilizované boxy, Dekorácie zo stabilizovaných a sušených kvetov.</description>
 <link>https://kvetyprevas.sk/produkty/stabilizovany-box-cherry-maxi</link>
 <g:image_link>https://kvetyprevas.sk/storage/products/c_182ba617b27d63e8d1f5173638f9a494.jpg</g:image_link>
 <g:price>79.00 EUR</g:price>
@@ -7087,7 +7088,7 @@
 <g:brand>Kvety pre Vás</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
-<g:product_type>Stabilizované boxy &gt; Vianoce &gt; Dekorácie zo stabilizovaných a sušených kvetov</g:product_type>
+<g:product_type>Vianoce &gt; Stabilizované boxy &gt; Dekorácie zo stabilizovaných a sušených kvetov</g:product_type>
 <g:custom_label_0>boxy</g:custom_label_0>
 <g:custom_label_1>60-100</g:custom_label_1>
 <g:custom_label_2>standard</g:custom_label_2>
@@ -7224,23 +7225,6 @@
 <g:custom_label_2>standard</g:custom_label_2>
 </item>
 <item>
-<g:id>451512</g:id>
-<title>Adventný veniec - ružový</title>
-<description>Adventný veniec - ružový od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Vianoce.</description>
-<link>https://kvetyprevas.sk/produkty/adventny-veniec-ruzovy</link>
-<g:image_link>https://kvetyprevas.sk/storage/products/c_a5ab9f6e978d47c98d656d9dbbb699f4.jpg</g:image_link>
-<g:price>45.00 EUR</g:price>
-<g:availability>in_stock</g:availability>
-<g:brand>Kvety pre Vás</g:brand>
-<g:condition>new</g:condition>
-<g:identifier_exists>no</g:identifier_exists>
-<g:product_type>Vianoce</g:product_type>
-<g:custom_label_0>smutocne</g:custom_label_0>
-<g:custom_label_1>35-60</g:custom_label_1>
-<g:custom_label_2>standard</g:custom_label_2>
-<g:custom_label_3>najoblubenejsie</g:custom_label_3>
-</item>
-<item>
 <g:id>924542</g:id>
 <title>Vianočný veniec na dvere - hnedý</title>
 <description>Vianočný veniec na dvere - hnedý od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Vianoce.</description>
@@ -7264,23 +7248,6 @@
 <link>https://kvetyprevas.sk/produkty/adventny-veniec-burgundy</link>
 <g:image_link>https://kvetyprevas.sk/storage/products/c_5861d450e5dc96b4685759607232d6a4.jpg</g:image_link>
 <g:price>59.00 EUR</g:price>
-<g:availability>in_stock</g:availability>
-<g:brand>Kvety pre Vás</g:brand>
-<g:condition>new</g:condition>
-<g:identifier_exists>no</g:identifier_exists>
-<g:product_type>Vianoce</g:product_type>
-<g:custom_label_0>smutocne</g:custom_label_0>
-<g:custom_label_1>35-60</g:custom_label_1>
-<g:custom_label_2>standard</g:custom_label_2>
-<g:custom_label_3>najoblubenejsie</g:custom_label_3>
-</item>
-<item>
-<g:id>513566</g:id>
-<title>Adventný veniec Cinnamon</title>
-<description>Adventný veniec Cinnamon od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Vianoce.</description>
-<link>https://kvetyprevas.sk/produkty/adventny-veniec-cinnamon</link>
-<g:image_link>https://kvetyprevas.sk/storage/products/c_0ce7a889512d1157a387f20ce561d954.jpg</g:image_link>
-<g:price>55.00 EUR</g:price>
 <g:availability>in_stock</g:availability>
 <g:brand>Kvety pre Vás</g:brand>
 <g:condition>new</g:condition>
@@ -7349,7 +7316,7 @@
 <link>https://kvetyprevas.sk/produkty/stabilizovany-box-cupcake</link>
 <g:image_link>https://kvetyprevas.sk/storage/products/c_29efca0566550a9a800dacf6e321f13f.jpg</g:image_link>
 <g:price>59.00 EUR</g:price>
-<g:availability>in_stock</g:availability>
+<g:availability>out_of_stock</g:availability>
 <g:brand>Kvety pre Vás</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
