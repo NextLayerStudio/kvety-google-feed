@@ -4280,7 +4280,7 @@
 <item>
 <g:id>985544</g:id>
 <title>Kytica Ginger</title>
-<description>Kytica Ginger od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Z lásky, Od 25€ do 50€, Vianoce.</description>
+<description>Kytica Ginger od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Od 25€ do 50€, Vianoce, Z lásky.</description>
 <link>https://kvetyprevas.sk/produkty/kytica-ginger</link>
 <g:image_link>https://kvetyprevas.sk/storage/products/c_0a64076d64a19daeba1143ff90d11e7a.jpg</g:image_link>
 <g:price>47.00 EUR</g:price>
@@ -4288,7 +4288,7 @@
 <g:brand>Kvety pre Vás</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
-<g:product_type>Z lásky &gt; Od 25€ do 50€ &gt; Vianoce</g:product_type>
+<g:product_type>Od 25€ do 50€ &gt; Vianoce &gt; Z lásky</g:product_type>
 <g:custom_label_0>kytice</g:custom_label_0>
 <g:custom_label_1>35-60</g:custom_label_1>
 <g:custom_label_2>standard</g:custom_label_2>
@@ -4296,7 +4296,7 @@
 <item>
 <g:id>123399</g:id>
 <title>Kytica Timber</title>
-<description>Kytica Timber od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Z lásky, Od 25€ do 50€, Vianoce.</description>
+<description>Kytica Timber od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Vianoce, Od 25€ do 50€, Z lásky.</description>
 <link>https://kvetyprevas.sk/produkty/kytica-timber</link>
 <g:image_link>https://kvetyprevas.sk/storage/products/c_6c6ee47a78cef5080638f0d606c745ce.jpg</g:image_link>
 <g:price>47.00 EUR</g:price>
@@ -4304,7 +4304,7 @@
 <g:brand>Kvety pre Vás</g:brand>
 <g:condition>new</g:condition>
 <g:identifier_exists>no</g:identifier_exists>
-<g:product_type>Z lásky &gt; Od 25€ do 50€ &gt; Vianoce</g:product_type>
+<g:product_type>Vianoce &gt; Od 25€ do 50€ &gt; Z lásky</g:product_type>
 <g:custom_label_0>kytice</g:custom_label_0>
 <g:custom_label_1>35-60</g:custom_label_1>
 <g:custom_label_2>standard</g:custom_label_2>
@@ -7033,23 +7033,6 @@
 <description>Adventný aranžmán Wish 1 od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Vianoce.</description>
 <link>https://kvetyprevas.sk/produkty/adventny-aranzman-wish-1</link>
 <g:image_link>https://kvetyprevas.sk/storage/products/c_b7c6ee169176478a93b42ab39d73f036.jpg</g:image_link>
-<g:price>39.00 EUR</g:price>
-<g:availability>in_stock</g:availability>
-<g:brand>Kvety pre Vás</g:brand>
-<g:condition>new</g:condition>
-<g:identifier_exists>no</g:identifier_exists>
-<g:product_type>Vianoce</g:product_type>
-<g:custom_label_0>kytice</g:custom_label_0>
-<g:custom_label_1>35-60</g:custom_label_1>
-<g:custom_label_2>standard</g:custom_label_2>
-<g:custom_label_3>najoblubenejsie</g:custom_label_3>
-</item>
-<item>
-<g:id>456656</g:id>
-<title>Adventný aranžmán Wish 2</title>
-<description>Adventný aranžmán Wish 2 od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Vianoce.</description>
-<link>https://kvetyprevas.sk/produkty/adventny-aranzman-wish-2</link>
-<g:image_link>https://kvetyprevas.sk/storage/products/c_097b3ad98bef82e972a87a94c294ad54.jpg</g:image_link>
 <g:price>39.00 EUR</g:price>
 <g:availability>in_stock</g:availability>
 <g:brand>Kvety pre Vás</g:brand>
