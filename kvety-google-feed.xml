@@ -6551,23 +6551,6 @@
 <g:custom_label_3>najoblubenejsie</g:custom_label_3>
 </item>
 <item>
-<g:id>545455</g:id>
-<title>Adventný aranžmán CHOCO</title>
-<description>Adventný aranžmán CHOCO od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Vianoce.</description>
-<link>https://kvetyprevas.sk/produkty/adventny-aranzman-choco</link>
-<g:image_link>https://kvetyprevas.sk/storage/products/c_086933e315c77459f907a1014a65c7b7.jpg</g:image_link>
-<g:price>57.00 EUR</g:price>
-<g:availability>in_stock</g:availability>
-<g:brand>Kvety pre Vás</g:brand>
-<g:condition>new</g:condition>
-<g:identifier_exists>no</g:identifier_exists>
-<g:product_type>Vianoce</g:product_type>
-<g:custom_label_0>kytice</g:custom_label_0>
-<g:custom_label_1>35-60</g:custom_label_1>
-<g:custom_label_2>standard</g:custom_label_2>
-<g:custom_label_3>najoblubenejsie</g:custom_label_3>
-</item>
-<item>
 <g:id>639874</g:id>
 <title>Stabilizovaný box Cherry MAXI</title>
 <description>Stabilizovaný box Cherry MAXI od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Vianoce, Stabilizované boxy, Dekorácie zo stabilizovaných a sušených kvetov.</description>
@@ -6910,6 +6893,39 @@
 <g:product_type>Stabilizované boxy &gt; Dekorácie zo stabilizovaných a sušených kvetov</g:product_type>
 <g:custom_label_0>boxy</g:custom_label_0>
 <g:custom_label_1>35-60</g:custom_label_1>
+<g:custom_label_2>standard</g:custom_label_2>
+</item>
+<item>
+<g:id>513615</g:id>
+<title>Veniec z bielych germín a gypsomilky</title>
+<description>Veniec z bielych germín a gypsomilky od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Vence zo živých kvetov.</description>
+<link>https://kvetyprevas.sk/produkty/veniec-z-bielych-germin-a-gypsomilky</link>
+<g:image_link>https://kvetyprevas.sk/storage/products/c_69ddc822b05473126402c68b61acff33.jpg</g:image_link>
+<g:price>70.00 EUR</g:price>
+<g:availability>in_stock</g:availability>
+<g:brand>Kvety pre Vás</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Vence zo živých kvetov</g:product_type>
+<g:custom_label_0>smutocne</g:custom_label_0>
+<g:custom_label_1>60-100</g:custom_label_1>
+<g:custom_label_2>standard</g:custom_label_2>
+<g:custom_label_3>najoblubenejsie</g:custom_label_3>
+</item>
+<item>
+<g:id>934614</g:id>
+<title>Stabilizovaný vianočný box Jingle</title>
+<description>Stabilizovaný vianočný box Jingle od rodinného kvetinárstva Kvety pre Vás v Bratislave. Čerstvo viazané v deň objednávky, doručenie po Bratislave a okolí do 1–2 hodín, 365 dní v roku. Kategória: Vianoce, Stabilizované boxy, Dekorácie zo stabilizovaných a sušených kvetov.</description>
+<link>https://kvetyprevas.sk/produkty/stabilizovany-vianocny-box-jingle</link>
+<g:image_link>https://kvetyprevas.sk/storage/products/c_5cbc6ca4fd0971d4d64ff5cc1d91375b.jpg</g:image_link>
+<g:price>79.00 EUR</g:price>
+<g:availability>in_stock</g:availability>
+<g:brand>Kvety pre Vás</g:brand>
+<g:condition>new</g:condition>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Vianoce &gt; Stabilizované boxy &gt; Dekorácie zo stabilizovaných a sušených kvetov</g:product_type>
+<g:custom_label_0>boxy</g:custom_label_0>
+<g:custom_label_1>60-100</g:custom_label_1>
 <g:custom_label_2>standard</g:custom_label_2>
 </item>
 </channel></rss>
